@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dunova AI 品牌 GMV 异动诊断" />
+    <title>Dunova AI · 品牌 GMV 异动诊断</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#top"><span class="brand-mark">D</span><span>Dunova AI</span></a>
+        <nav aria-label="主导航">
+          <a class="nav-item active" href="#overview">诊断总览</a>
+          <a class="nav-item" href="#insights">归因洞察</a>
+          <a class="nav-item" href="#actions">行动建议</a>
+        </nav>
+        <div class="sidebar-footer"><span class="status-dot"></span>数据已同步<br /><small>模拟数据 · 仅作展示</small></div>
+      </aside>
+
+      <main id="top">
+        <header class="topbar">
+          <button class="menu-button" id="menuButton" aria-label="打开菜单">☰</button>
+          <div><p class="eyebrow">AI BRAND PERFORMANCE COPILOT</p><h1>品牌 GMV 异动诊断</h1></div>
+          <div class="header-meta"><span>数据周期</span><strong>2026.08.01 – 08.28</strong></div>
+        </header>
+
+        <section class="hero" id="overview">
+          <div>
+            <p class="eyebrow">DUNOVA · 增长诊断中心</p>
+            <h2>GMV 下降的原因，<em>不止一个。</em></h2>
+            <p class="hero-copy">融合业务中心、达人分层与内容表现信号，快速定位增长异动背后的关键变量。</p>
+          </div>
+          <div class="selector-group">
+            <label>业务中心<select id="businessSelect"><option value="全域">全域业务中心</option><option value="抖音">抖音业务中心</option><option value="淘系">淘系业务中心</option><option value="内容">内容电商中心</option></select></label>
+            <label>达人类型<select id="creatorSelect"><option value="全部">全部达人</option><option value="头部">头部达人</option><option value="腰部">腰部达人</option><option value="长尾">长尾达人</option></select></label>
+          </div>
+        </section>
+
+        <section class="metric-grid" aria-label="核心指标">
+          <article class="metric-card"><p>累计 GMV</p><strong id="gmv">¥ 12,846,300</strong><span class="negative" id="gmvChange">↓ 12.8% 较上周期</span></article>
+          <article class="metric-card"><p>成交订单</p><strong id="orders">86,420</strong><span class="negative" id="ordersChange">↓ 8.6% 较上周期</span></article>
+          <article class="metric-card"><p>支付转化率</p><strong id="conversion">3.42%</strong><span class="positive" id="conversionChange">↑ 0.18pp 较上周期</span></article>
+          <article class="metric-card highlight"><p>AI 诊断结论</p><strong id="conclusion">达人供给下滑</strong><span id="conclusionSub">贡献 46% 的 GMV 缺口</span></article>
+        </section>
+
+        <section class="dashboard" id="insights">
+          <article class="panel trend-panel"><div class="panel-heading"><div><p class="eyebrow">TREND</p><h3>GMV 走势与预警</h3></div><span class="legend"><i></i>本周期 <b></b>上周期</span></div><div class="chart-wrap"><svg id="trendChart" viewBox="0 0 760 260" role="img" aria-label="GMV 趋势图"></svg></div><div class="alert"><span>✦</span><p><strong id="alertTitle">异常信号：</strong><span id="alertText">8 月 18 日起，腰部达人开播数量连续下降，GMV 缺口开始扩大。</span></p></div></article>
+          <article class="panel score-panel"><div class="panel-heading"><div><p class="eyebrow">DIAGNOSIS</p><h3>异动归因评分</h3></div><span class="pill">AI 分析完成</span></div><div id="scoreList" class="score-list"></div></article>
+        </section>
+
+        <section class="panel table-panel"><div class="panel-heading"><div><p class="eyebrow">CREATOR SEGMENTS</p><h3>达人类型表现</h3></div><span class="muted">点击行查看诊断</span></div><div class="table-scroll"><table><thead><tr><th>达人类型</th><th>GMV</th><th>环比</th><th>开播达人</th><th>平均客单</th><th>诊断</th></tr></thead><tbody id="creatorTable"></tbody></table></div></section>
+
+        <section class="actions" id="actions"><div><p class="eyebrow">NEXT BEST ACTION</p><h2>建议优先修复<br />腰部达人的供给与转化</h2></div><div id="actionList" class="action-list"></div></section>
+        <footer>© 2026 Dunova AI · 本页为脱敏模拟数据展示，不构成经营建议。</footer>
+      </main>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"dunova-ai-brand-diagnosis","version":"1.0.0","private":true,"scripts":{"start":"npx serve .","build":"echo 'Static site: no build step required'"}}
